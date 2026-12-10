@@ -40,4 +40,4 @@ The project explores inflation trends across rural and urban sectors, food categ
 Consumer Price Index data from the Government of India, as referenced in the project workbook.
 
 ## Author
-Tushar Kurundkar
+Aparna Kurundkar
